@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="../Third folder/bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <script src="../Third folder/bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+
+    <link rel="stylesheet"
+        href="../Third folder/fontawesome-free-7.0.1-web (2)/fontawesome-free-7.0.1-web/css/all.min.css">
+
+
+
+    <style>
+        .navbar {
+            background-color: #2f6b4f;
+
+        }
+
+        .navbar a {
+            color: white;
+        }
+
+
+
+        .section2 {
+            background-image: url(tt3.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+            height: 600px;
+        }
+
+        .sec1-1 {
+            border: 1px solid black;
+            margin: 20px;
+        }
+
+        .sec2-2 {
+            border: 1px solid black;
+        }
+
+
+
+        .team-section {
+            padding: 80px 0;
+            background-color: #f3f7f1;
+        }
+
+        .team-card {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            margin-bottom: 80px;
+        }
+
+
+        .team-image img {
+            width: 100%;
+            height: 400px;
+            max-width: 420px;
+            border-radius: 20px;
+        }
+
+        .team-image {
+            padding: 10px;
+            border: 1px;
+            border-top: 7px solid #d96a1e;
+            border-bottom: 7px solid #d96a1e;
+            border-left: 1px solid #d96a1e;
+            border-right: 1px solid #d96a1e;
+            border-radius: 20px;
+            box-shadow: 30px 30px 30px #c09274;
+        }
+
+        .team-content h3 {
+            font-size: 30px;
+            font-weight: 600;
+        }
+
+        .team-content p {
+            font-size: 16px;
+            line-height: 1.9;
+            margin-bottom: 12px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+
+            .team-card,
+            .team-card.reverse {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+
+
+        .social {
+            text-decoration: none;
+        }
+
+        .social-icon {
+            font-size: 30px;
+            transition: all 0.5s;
+        }
+
+        .social-icon:hover {
+            transform: scale(1.1);
+            font-size: 40px;
+        }
+    </style>
+
+
+</head>
+
+<body>
+
+    <!--header-->
+    <section>
+        <div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <nav class="navbar navbar-expand-sm">
+
+                        <a class="navbar-brand ps-4" href="#">Bella Vista</a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collaps">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="collaps">
+                            <ul class="navbar-nav ms-auto">
+                                <li class="nav-item ">
+                                    <a class="nav-link" href="home.html">Home</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="about.html">About</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="services.html">Services</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link" href="portfolio.html">Portfolio</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="single-portfolio.html">Single Portfolio</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="pricing.html">Pricing</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link" href="blog.html">Blog</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="single-blog.html">Single Blog</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="team.html">Team</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link pe-4" href="contact.html">Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--section intro-->
+    <section class="container-fluid text-center text-white section2">
+        <div class="row">
+            <h1 class="fw-bold mt-5 pt-5">Meet The Team Behond Our Kitchen</h1>
+            <p class="mt-2">Behind every exceptional dish is a passionate team dedicated to quality, creativity, and
+                excellence. Our <br>
+                restaurant is built on the belief that great food begins with great people. From experienced chefs who
+                <br>
+                master the art of flavor to service professionals who ensure every guest feels welcome, our team works
+                <br>
+                together to create unforgettable dining experiences. <br>
+
+                Each member of our kitchen and service staff brings years of experience, attention to detail, and a deep
+                <br>
+                respect for culinary traditions. We carefully select our ingredients, refine our techniques, and <br>
+                collaborate closely to ensure every plate reflects our commitment to freshness and authenticity. <br>
+                Teamwork is at the heart of everything we do - it allows us to maintain consistency while continuously
+                <br>
+                evolving our menu. <br>
+
+                Our team is driven by a shared passion for hospitality and innovation. We believe that food is more than
+                <br>
+                nourishment; it is a way to connect people, tell stories, and celebrate culture. This philosophy guides
+                <br>
+                us every day, inspiring us to deliver not just meals, but moments worth remembering.
+            </p>
+        </div>
+    </section>
+
+
+    <section class="team-section">
+        <div class="container">
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="tt4.jpg" alt="Head Chef">
+                </div>
+                <div class="team-content">
+                    <h3 class="fw-bold">Alessandro Rossi</h3>
+                    <p class="text-muted">Head Chef</p>
+                    <p>
+                        Alessandro Rossi is the creative force behind our kitchen, bringing over twelve years of <br>
+                        professional culinary experience. <br>
+                        Trained in traditional Italian cuisine, he believes exceptional food begins <br>
+                        with respect for ingredients, precision, and passion. <br>
+                    </p>
+                    <p>
+                        His leadership focuses on teamwork and consistency, ensuring that every dish reflects <br>
+                        authenticity, balance, and refined technique. <br>
+                    </p>
+                </div>
+            </div>
+
+        
+            <div class="team-card">
+                <div class="team-content">
+                    <h3 class="fw-bold">Sofia Bianchi</h3>
+                    <p class="text-muted">Pastry Chef</p>
+                    <p>
+                        Sofia Bianchi crafts desserts that complete the dining experience. With years of expertise <br>
+                        in pastry arts, she combines classic <br>
+                        techniques with creative expression to deliver elegant and balanced flavors.
+                    </p>
+                    <p>
+                        Her desserts are inspired by seasonal ingredients and modern presentation, <br>
+                        creating memorable final courses for every guest.
+                    </p>
+                </div>
+                <div class="team-image">
+                    <img src="tt5.jpg" alt="Pastry Chef">
+                </div>
+            </div>
+
+        
+            <div class="team-card">
+                <div class="team-image">
+                    <img src="tt6.jpg" alt="Restaurant Manager">
+                </div>
+                <div class="team-content">
+                    <h3 class="fw-bold">Marco De Luca</h3>
+                    <p class="text-muted">Restaurant Manager</p>
+                    <p>
+                        Marco De Luca manages daily operations with a focus on hospitality excellence. <br>
+                        His experience ensures smooth coordination between the kitchen <br>
+                        and service teams.
+                    </p>
+                    <p>
+                        He believes outstanding dining is about atmosphere, service quality, and <br>
+                        attention to every detail that shapes the guest experience.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!--footer-->
+    <footer class="pt-5 pb-4" style="background:#2f6b4f; color:white;">
+        <div class="container">
+            <div class="row">
+
+                <!-- About -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h3 class="fw-bold">Bella Vista</h3>
+                    <p class="mt-3">
+                        Enjoy a modern, beautiful and fully responsive restaurant website.
+                        Here you can showcase your best dishes, menu, services and everything your brand offers.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="fw-bold">Quick Links</h5>
+                    <ul class="list-unstyled mt-3">
+                        <li><a href="home.html" class="text-white text-decoration-none">Home</a></li>
+                        <li><a href="about.html" class="text-white text-decoration-none">About</a></li>
+                        <li><a href="services.html" class="text-white text-decoration-none">Services</a></li>
+                        <li><a href="portfolio.html" class="text-white text-decoration-none">Portfolio</a></li>
+                        <li><a href="single-portfolio.html" class="text-white text-decoration-none">Single Portfolio</a>
+                        </li>
+                    </ul>
+                </div>
+
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="fw-bold">More Quick links</h5>
+                    <ul class="list-unstyled mt-3">
+                        <li><a href="pricing.html" class="text-white text-decoration-none">Pricing</a></li>
+                        <li><a href="blog.html" class="text-white text-decoration-none">Blog</a></li>
+                        <li><a href="single-blog.html" class="text-white text-decoration-none">Single Blog</a></li>
+                        <li><a href="team.html" class="text-white text-decoration-none">Team</a></li>
+                        <li><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact + Social -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5 class="fw-bold">Contact Us</h5>
+                    <div class=" mt-3">
+                        <a class="text-white social" href="#"><i class="fa-solid fa-map-pin me-2"></i>Herat,
+                            Afghanistan</a> <br>
+                        <a class="text-white social" href="#"><i
+                                class="fa-solid fa-phone me-2"></i>+93-799-2000-20</a><br>
+                        <a class="text-white social" href="#"><i
+                                class="fa-solid fa-message me-2"></i>info@bellavista.com</a><br>
+                    </div>
+
+                    <div class="d-flex gap-3 mt-3 fs-4">
+                        <a href="#" class="text-white"><i class="fa-brands fa-facebook social-icon"></i></a>
+                        <a href="#" class="text-white"><i class="fa-brands fa-twitter social-icon"></i></a>
+                        <a href="#" class="text-white"><i class="fa-solid fa-message social-icon"></i></a>
+                        <a href="#" class="text-white"><i class="fa-brands fa-whatsapp social-icon"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="row">
+                <div class="text-center mt-4 border-top pt-3" style="opacity:0.8;">
+                    &copy; 2025 Bella Vista _ All Rights Reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+</body>
+
+</html>

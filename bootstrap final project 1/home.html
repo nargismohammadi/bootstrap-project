@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="../Third folder/bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <script src="../Third folder/bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+
+    <link rel="stylesheet"
+        href="../Third folder/fontawesome-free-7.0.1-web (2)/fontawesome-free-7.0.1-web/css/all.min.css">
+
+    <style>
+        .navbar {
+            width: 100%;
+            background-color: #2f6b4f;
+        }
+
+        .navbar a {
+            color: white;
+        }
+
+        .head {
+            background-image: url(./tem17.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 600px;
+            background-attachment: fixed;
+        }
+
+        .head .heading {
+            color: black;
+            padding-top: 150px;
+        }
+
+        .head .heading .h1 {
+            font-size: 70px;
+        }
+
+        .head .heading .button {
+            background-color: #d96a1e;
+        }
+
+
+
+        .image {
+            border-radius: 50%;
+            margin-top: -80px;
+            margin-left: 20%;
+            box-shadow: 10px 10px 10px #2f6b4f;
+        }
+
+        .button {
+            background-color: #d96a1e;
+        }
+
+        .card {
+            transition: all 0.5s;
+        }
+
+        .card-text {
+            color: #2f6b4f;
+        }
+
+        .card:hover {
+            transform: scale(1.1);
+            background-color: #d96a1e;
+        }
+
+
+
+        .main3 {
+            background-color: #2f6b4f;
+            color: white;
+            padding: 20px;
+        }
+
+
+        .modal-button {
+            border: 1px solid black;
+            border-radius: 50%;
+            color: #d96a1e;
+            margin-top: -50px;
+            background-color: white;
+            font-size: 70px;
+            box-shadow: 10px 10px 10px rgb(221, 175, 89);
+        }
+
+
+        .choose {
+            border: 1px solid black;
+            height: 150px;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+            transition: all 0.5s;
+            box-shadow: 10px 10px 10px rgb(221, 175, 89);
+            border-radius: 20px;
+        }
+
+        .choose:hover {
+            transform: scale(1.1);
+        }
+
+        .icon {
+            font-size: 80px;
+            background-color: none;
+            color: #d96a1e;
+
+        }
+
+        .text-shadow {
+            text-shadow: 5px 5px 10px black;
+        }
+
+
+        .client1 {
+            border: 1px solid white;
+            height: 250px;
+            background-color: #d96a1e;
+            color: white;
+            border-radius: 10px;
+            box-shadow: 20px 20px 20px #d96a1e;
+
+        }
+
+        .client2 {
+            border: 1px solid white;
+            height: 250px;
+            background-color: #2f6b4f;
+            color: white;
+            border-radius: 10px;
+            box-shadow: 20px 20px 20px #2f6b4f;
+        }
+
+        .client-img {
+            border-radius: 50%;
+            height: 70px;
+            width: 70px;
+            margin-top: -40px;
+            margin-left: 20px;
+
+        }
+
+        .client2 i {
+            color: yellow;
+            transition: all 0, 5s;
+        }
+
+        .client2 i:hover {
+            transform: scale(1.1);
+        }
+
+        .client1 i {
+            color: yellow;
+        }
+
+        .client1 i:hover {
+            transform: scale(1.1);
+        }
+
+        .social {
+            text-decoration: none;
+        }
+
+        .social-icon {
+            font-size: 30px;
+            transition: all 0.5s;
+        }
+
+        .social-icon:hover {
+            transform: scale(1.1);
+            font-size: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <!--header-->
+    <section>
+        <div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <nav class="navbar navbar-expand-sm">
+
+                        <a class="navbar-brand ps-4" href="#">Bella Vista</a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collaps">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="collaps">
+                            <ul class="navbar-nav ms-auto">
+                                <li class="nav-item ">
+                                    <a class="nav-link" href="home.html">Home</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="about.html">About</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="services.html">Services</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link" href="portfolio.html">Portfolio</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="single-portfolio.html">Single Portfolio</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link" href="pricing.html">Pricing</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link" href="blog.html">Blog</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="single-blog.html">Single Blog</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="team.html">Team</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link pe-4" href="contact.html">Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+
+            <div class="row head ps-4">
+                <div class="col-lg-12 heading">
+                    <h1 class="fw-bold h1">Bella Vista</h1>
+                    <h4>Italian Resturant</h4>
+                    <p>Discover the authentic taste of italy in every <br>
+                        fresh ingrediante, handcrafted recipes, and a warm italian atmosphere-all waiting for <br>
+                        you at bella vista. <br>
+                        From traditional pasta and wood-fired pizzas to modern Italian creations, every dish is made
+                        with
+                        <br>
+                        passion and perfection. <br>
+                        Enjoy a memorable dining experience where flavor, elegance, and comfort come together.
+                    </p>
+                    <button type="button" class="btn  button">Reserve a table</button>
+                </div>
+            </div>
+        </div>
+    </section> <br><br><br><br>
+
+
+    <!--main 1 card-->
+    <section class="container">
+        <div class="row text-center ms-5">
+            <div class="col-lg-4">
+                <div class="container mt-3">
+                    <div class="card shadow" style="width:300px;">
+                        <img class="card-img-top img-fluid image" src="mar.jpg" alt="Card image" style="width:60%">
+                        <div class="card-body">
+                            <h4 class="card-title">Margarita pizza</h4>
+                            <p class="card-text">A classic Italian pizza topped with fresh mozzarella, basil leaves, and
+                                our signature tomato sauce.</p>
+                            <div class="d-flex justify-content-between aling-items-center">
+                                <h5 class="fw-bold">$12.00</h5>
+                                <a href="#" class="btn button">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="container mt-3">
+                    <div class="card shadow" style="width:300px;">
+                        <img class="card-img-top img-fluid image" src="alfredo.jpg" alt="Card image" style="width:60%">
+                        <div class="card-body">
+                            <h4 class="card-title">Alfredo chicken pasta</h4>
+                            <p class="card-text">Creamy fettuccine pasta cooked with parmesan cheese, garlic butter, and
+                                rich Alfredo sauce.</p>
+                            <div class="d-flex justify-content-between aling-items-center">
+                                <h5 class="fw-bold">$7.00</h5>
+                                <a href="#" class="btn button">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="container mt-3">
+                    <div class="card shadow" style="width:300px;">
+                        <img class="card-img-top img-fluid image" src="salmon.jpg" alt="Card image" style="width:60%">
+                        <div class="card-body">
+                            <h4 class="card-title">Grilled salmon</h4>
+                            <p class="card-text">Fresh grilled salmon served with lemon, seasonal vegetables, and
+                                Italian herbs.</p>
+                            <div class="d-flex justify-content-between aling-items-center">
+                                <h5 class="fw-bold">$18.00</h5>
+                                <a href="#" class="btn button">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section> <br><br>
+
+    <!--main 2 card-->
+    <section class="container p-0 mt-5">
+        <div class="row text-center ms-5">
+
+            <div class="col-lg-4">
+                <div class="container mt-3">
+                    <div class="card shadow" style="width:300px;">
+                        <img class="card-img-top img-fluid image" src="cezar.jpg" alt="Card image" style="width:60%">
+                        <div class="card-body">
+                            <h4 class="card-title">Caesar Salad</h4>
+                            <p class="card-text">Crispy romaine lettuce with grilled chicken, parmesan, croutons, and
+                                creamy Caesar dressing.</p>
+                            <div class="d-flex justify-content-between aling-items-center">
+                                <h5 class="fw-bold">$10.00</h5>
+                                <a href="#" class="btn button">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="container mt-3">
+                    <div class="card shadow" style="width:300px;">
+                        <img class="card-img-top img-fluid image" src="beaf2.jpg" alt="Card image" style="width:60%">
+                        <div class="card-body">
+                            <h4 class="card-title">Beef Steak</h4>
+                            <p class="card-text">Juicy beef steak cooked to perfection, served with roasted potatoes and
+                                herb butter.</p>
+                            <div class="d-flex justify-content-between aling-items-center">
+                                <h5 class="fw-bold">$7.00</h5>
+                                <a href="#" class="btn button">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="container mt-3">
+                    <div class="card shadow" style="width:300px;">
+                        <img class="card-img-top img-fluid image" src="sharmp.jpg" alt="Card image" style="width:60%">
+                        <div class="card-body">
+                            <h4 class="card-title">Shrimp Risotto</h4>
+                            <p class="card-text">Creamy Italian risotto cooked with fresh shrimp, parmesan, and white
+                                sauce.</p>
+                            <div class="d-flex justify-content-between aling-items-center">
+                                <h5 class="fw-bold">$23.00</h5>
+                                <a href="#" class="btn button">Add to cart</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <section class="container-fluid">
+        <div class="row mt-5 pb-5 main3  text-center">
+            <h1 class="fw-bold">Our Special Categories</h1>
+            <p class="mt-3">A collection of our most popular food categroies, made with fresh ingredients and authentic
+                italian <br>
+                flavor Discover the authentic taste of Italy in every bite. <br>
+                Fresh ingredients, handcrafted recipes, and a warm Italian atmosphere-all waiting for you at Bella Vista
+                .</p>
+        </div>
+    </section>
+
+
+    <!--catagories-->
+    <section class="container">
+        <div class="row ms-5">
+            <div class="col-lg-3">
+                <button type="button" class="btn modal-button" data-bs-toggle="modal" data-bs-target="#modal1">
+                    <i class="fa-solid fa-pizza-slice"></i>
+                </button>
+
+                <!-- The Modal -->
+                <div class="modal" id="modal1">
+                    <div class="modal-dialog modal-sm">
+                        <div class="modal-content">
+
+                            <!-- Modal Header -->
+                            <div class="modal-header">
+                                <img src="tem16.jpg" alt="" style="height: 300px; width: 100%;">
+                            </div>
+
+                            <!-- Modal body -->
+                            <div class="modal-body">
+                                <h4>Margarita pizza</h4>
+                                <p>A classic Italian pizza topped with fresh mozzarella, basil leaves,and our signature
+                                    tomato sauce.</p>
+                                <div class="d-flex justify-content-between aling-items-center">
+                                    <h5 class="fw-bold">$12.00</h5>
+                                    <a href="#" class="btn button">Add to cart</a>
+                                </div>
+                            </div>
+
+                            <!-- Modal footer -->
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3">
+                <button type="button" class="btn modal-button" data-bs-toggle="modal" data-bs-target="#modal2">
+                    <i class="fa-solid fa-burger"></i>
+                </button>
+
+                <!-- The Modal -->
+                <div class="modal" id="modal2">
+                    <div class="modal-dialog modal-sm">
+                        <div class="modal-content">
+
+                            <!-- Modal Header -->
+                            <div class="modal-header">
+                                <img src="burger.jpg" alt="" style="height: 300px; width: 100%;">
+                            </div>
+
+                            <!-- Modal body -->
+                            <div class="modal-body">
+                                <h4>Burger</h4>
+                                <p>Juicy, fresh, and full of flavor-our handcrafted burgers are made with premium
+                                    beef and fresh toppings</p>
+                                <div class="d-flex justify-content-between aling-items-center">
+                                    <h5 class="fw-bold">$10.00</h5>
+                                    <a href="#" class="btn button">Add to cart</a>
+                                </div>
+                            </div>
+
+                            <!-- Modal footer -->
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3">
+                <button type="button" class="btn modal-button" data-bs-toggle="modal" data-bs-target="#modal3">
+                    <i class="fa-solid fa-martini-glass"></i>
+                </button>
+
+                <!-- The Modal -->
+                <div class="modal" id="modal3">
+                    <div class="modal-dialog modal-sm">
+                        <div class="modal-content">
+
+                            <!-- Modal Header -->
+                            <div class="modal-header">
+                                <img src="drink.jpg" alt="" style="height: 300px; width: 100%;">
+                            </div>
+
+                            <!-- Modal body -->
+                            <div class="modal-body">
+                                <h4>Drinks (Cold,Hot)</h4>
+                                <p>From premium coffee to herbal teas, enjoy warm flavors for every moment.</p>
+                                <div class="d-flex justify-content-between aling-items-center">
+                                    <h5 class="fw-bold">$9.00</h5>
+                                    <a href="#" class="btn button">Add to cart</a>
+                                </div>
+                            </div>
+
+                            <!-- Modal footer -->
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3">
+                <button type="button" class="btn modal-button" data-bs-toggle="modal" data-bs-target="#modal4">
+                    <i class="fa-solid fa-ice-cream"></i>
+                </button>
+
+                <!-- The Modal -->
+                <div class="modal" id="modal4">
+                    <div class="modal-dialog modal-sm">
+                        <div class="modal-content">
+
+                            <!-- Modal Header -->
+                            <div class="modal-header">
+                                <img src="ice.jpg" alt="" style="height: 300px; width: 100%;">
+                            </div>
+
+                            <!-- Modal body -->
+                            <div class="modal-body">
+                                <h4>Ice Cream</h4>
+                                <p>Ice Cream
+                                    Creamy, smooth, and perfectly sweet-available in several flavors.</p>
+                                <div class="d-flex justify-content-between aling-items-center">
+                                    <h5 class="fw-bold">$5.00</h5>
+                                    <a href="#" class="btn button">Add to cart</a>
+                                </div>
+                            </div>
+
+                            <!-- Modal footer -->
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!--choose-->
+    <section class="container">
+        <div class="row  mt-5">
+            <div class="col-lg-6 mb-5">
+                <h1 class="fw-bold">Why Choose Our Food</h1>
+                <p>At Bella Vista, every dish is crafted with passion, care, and the finest ingredients.
+                    We believe food is more than a meal-it's an experience that should bring comfort, joy, and
+                    unforgettable flavor.
+                    From fresh herbs to premium cheeses, from slow-cooked sauces to hand-tossed dough, every step of our
+                    cooking process is designed to deliver authentic Italian taste.
+
+                    We take pride in selecting natural, high-quality ingredients that not only make our dishes
+                    delicious, but also healthy and nourishing.
+                    Whether you're craving a crispy pizza, creamy pasta, or a refreshing cold drink, our menu offers
+                    something for every mood and every moment.
+
+                    Our team works with love, creativity, and attention to detail to make sure every plate that reaches
+                    your table is perfect.
+                    Once you taste it, you'll understand why Bella Vista is more than just a restaurant-it's a place
+                    where flavor comes alive.</p>
+            </div>
+
+
+
+            <div class="col-lg-6">
+                <div class="row ms-5 ">
+                    <div class="col-lg-5 choose m-2">
+                        <i class="fa-solid fa-truck icon"></i>
+                        <h4 class="mt-3">Fast Delivery</h4>
+                    </div>
+                    <div class="col-lg-5 choose  m-2">
+                        <i class="fa-solid fa-handshake icon"></i>
+                        <h4 class="mt-3">Healthy</h4>
+                    </div>
+                </div>
+                <div class="row ms-5">
+                    <div class="col-lg-5 choose m-2">
+                        <i class="fa-solid fa-user icon"></i>
+                        <h4 class="mt-3">Online Order</h4>
+                    </div>
+                    <div class="col-lg-5 choose  m-2">
+                        <i class="fa-solid fa-burger icon"></i>
+                        <h4 class="mt-3">Delicious</h4>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!--feedback-->
+    <section class="container">
+        <div class="row text-center mt-5 mb-3">
+            <h1 class="fw-bold text-shadow">Client Feedback</h1>
+            <h6 class="mb-5">Real experiences from our happy client.</h6>
+        </div>
+        <div class="row d-flex">
+            <div class="col-lg-5 ms-5 me-3 client1 mb-5">
+                <img class="img-fluid client-img" src="cli2.jpg" alt="">
+                <h6 class="mt-3">Sarah johnson</h6>
+                <p>"This restaurant has the best food I've ever tried. The delivery was fast, the packaging was clean,
+                    and the taste was absolutely perfect."</p>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+            <div class="col-lg-5  ms-5 client2 mb-5">
+                <img class="img-fluid client-img" src="cli3.jpg" alt="">
+                <h6 class="mt-3">Michael smith</h6>
+                <p>"I ordered pasta and a cold drink. Everything was fresh, delicious, and delivered exactly on time.
+                    Highly recommended exllent!"</p>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star "></i>
+            </div>
+
+        </div>
+    </section>
+
+    <!--footer-->
+    <footer class="pt-5 pb-4" style="background:#2f6b4f; color:white;">
+        <div class="container">
+            <div class="row">
+
+                <!-- About -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h3 class="fw-bold">Bella Vista</h3>
+                    <p class="mt-3">
+                        Enjoy a modern, beautiful and fully responsive restaurant website.
+                        Here you can showcase your best dishes, menu, services and everything your brand offers.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="fw-bold">Quick Links</h5>
+                    <ul class="list-unstyled mt-3">
+                        <li><a href="home.html" class="text-white text-decoration-none">Home</a></li>
+                        <li><a href="about.html" class="text-white text-decoration-none">About</a></li>
+                        <li><a href="services.html" class="text-white text-decoration-none">Services</a></li>
+                        <li><a href="portfolio.html" class=" text-white text-decoration-none">Portfolio</a></li>
+                        <li><a href="single-portfolio.html" class="text-white text-decoration-none">Single Portfolio</a>
+                        </li>
+                    </ul>
+                </div>
+
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="fw-bold">More Quick links</h5>
+                    <ul class="list-unstyled mt-3">
+                        <li><a href="pricing.html" class="text-white text-decoration-none">Pricing</a></li>
+                        <li><a href="blog.html" class="text-white text-decoration-none">Blog</a></li>
+                        <li><a href="single-blog.html" class="text-white text-decoration-none">Single Blog</a></li>
+                        <li><a href="team.html" class="text-white text-decoration-none">Team</a></li>
+                        <li><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact + Social -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5 class="fw-bold">Contact Us</h5>
+                    <div class=" mt-3">
+                        <a class="text-white social" href="#"><i class="fa-solid fa-map-pin me-2"></i>Herat,
+                            Afghanistan</a> <br>
+                        <a class="text-white social" href="#"><i
+                                class="fa-solid fa-phone me-2"></i>+93-799-2000-20</a><br>
+                        <a class="text-white social" href="#"><i
+                                class="fa-solid fa-message me-2"></i>info@bellavista.com</a><br>
+                    </div>
+
+                    <div class="d-flex gap-3 mt-3 fs-4">
+                        <a href="#" class="text-white"><i class="fa-brands fa-facebook social-icon"></i></a>
+                        <a href="#" class="text-white"><i class="fa-brands fa-twitter social-icon"></i></a>
+                        <a href="#" class="text-white"><i class="fa-solid fa-message social-icon"></i></a>
+                        <a href="#" class="text-white"><i class="fa-brands fa-whatsapp social-icon"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="row">
+                <div class="text-center mt-4 border-top pt-3" style="opacity:0.8;">
+                    &copy; 2025 Bella Vista _ All Rights Reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="../Third folder/bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <script src="../Third folder/bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+
+    <link rel="stylesheet"
+        href="../Third folder/fontawesome-free-7.0.1-web (2)/fontawesome-free-7.0.1-web/css/all.min.css">
+
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.css">
+
+    <style>
+        .navbar {
+            background-color: #2f6b4f;
+
+        }
+
+        .navbar a {
+            color: white;
+        }
+
+
+
+
+        .section1 {
+            background-image: url(tem1.png);
+            background-size: cover;
+            background-repeat: no-repeat;
+            height: 600px;
+        }
+
+        .section1 .text {
+            font-size: 50px;
+            text-shadow: 20px 20px 20px black;
+        }
+
+        .button {
+            background-color: #d96a1e;
+        }
+
+        .section1-1 {
+            border: 1px solid white;
+            height: 420px;
+            width: 50%;
+            margin-top: 60px;
+            margin-left: 25%;
+            text-align: center;
+            background-color: rgba(0, 0, 0, 0.4);
+            border-radius: 30px;
+            box-shadow: 20px 20px 20px black;
+            opacity: 0.9;
+            transition: all 0.5s;
+        }
+
+        .section1-1:hover {
+            transform: scale(1.1);
+        }
+
+        .section2-img {
+            box-shadow: 30px 30px 30px #2f6b4f;
+            align-content: center;
+            border: 1px solid black;
+            border-radius: 20px;
+        }
+
+        .section2-text {
+            box-shadow: 30px 30px 30px #2f6b4f;
+            border: 1px solid black;
+            border-radius: 20px;
+            transition: all 0.5;
+        }
+
+        @keyframes color {
+            from {
+                background-color: white;
+            }
+
+            to {
+                background-color: rgb(51, 5, 74);
+            }
+
+            to {
+                background-color: rgb(121, 67, 34);
+            }
+
+            to {
+                background-color: #2f6b4f;
+            }
+        }
+
+        .section2-text:hover {
+            animation-name: color;
+            animation-iteration-count: infinite;
+            animation-duration: 10s;
+            animation-timing-function: ease;
+        }
+
+        .section3-icon {
+            color: #d96a1e;
+        }
+
+        .sec-border {
+            border: 1px solid black;
+            box-shadow: 10px 10px 10px #2f6b4f;
+            transition: all 0.5s;
+        }
+
+        .sec-border:hover {
+            transform: scale(1.1);
+        }
+
+
+        .section4-number {
+            background-color: #f9f9f9;
+            padding: 50px;
+            text-align: center;
+        }
+
+        .stats-section {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+
+
+        .stats-intro {
+            margin-bottom: 40px;
+        }
+
+        .cards-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #fff;
+            border-radius: 15px;
+            padding: 30px;
+            width: 200px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .number {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #d96a1e;
+        }
+
+
+
+
+
+
+        .social {
+            text-decoration: none;
+        }
+
+        .social-icon {
+            font-size: 30px;
+            transition: all 0.5s;
+        }
+
+        .social-icon:hover {
+            transform: scale(1.1);
+            font-size: 40px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!--header-->
+    <section>
+        <div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <nav class="navbar navbar-expand-sm">
+
+                        <a class="navbar-brand ps-4" href="#">Bella Vista</a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collaps">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="collaps">
+                            <ul class="navbar-nav ms-auto">
+                                <li class="nav-item ">
+                                    <a class="nav-link" href="home.html">Home</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="about.html">About</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="services.html">Services</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link" href="portfolio.html">Portfolio</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="single-portfolio.html">Single Portfolio</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="pricing.html">Pricing</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link" href="blog.html">Blog</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="single-blog.html">Single Blog</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="team.html">Team</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link pe-4" href="contact.html">Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="container-fluid section1">
+        <div class="row text-white">
+            <div class="section1-1">
+                <h1 class="fw-bold text pt-4">About us</h1>
+                <p class="fw-bold pt-2">"We create quality, we build trust, we deliver excellence <br>
+                    Welcome to a world of flavors and delightful aromas! Every meal here is an unforgettable experience,
+                    <br>
+                    where each bite is crafted with care and love, and every moment with us brings a unique sense of
+                    comfort <br>
+                    and joy. Our space is designed not just for dining, but to offer a complete experience of
+                    ambiance,<br>
+                    sound, light, and a delightful feeling that lingers. Get ready to discover a story of tastes and
+                    <br>
+                    cherished memories with every visit."
+                </p>
+                <button type="button" class="btn button">Meat the team</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="container">
+        <div class="row mt-5 me-5 justify-content-between ">
+            <div class="col-lg-6 ps-4 section2-text">
+                <h1 class="fw-bold pt-4">Our story</h1>
+                <p class="">Bella Vista Restaurant was founded with a simple dream: to create a warm, elegant, and
+                    unforgettable
+                    dining experience where every guest feels at home. What began as a small family idea slowly grew
+                    into a culinary destination known for its passion, creativity, and devotion to excellence.
+
+                    From the very first day, Bella Vista focused on more than just food-it focused on emotions. Every
+                    dish served in our kitchen carries a story, a memory, and a piece of the culture that shaped us.
+                    Over the years, we have combined traditional techniques with modern culinary art, bringing a unique
+                    fusion of flavors that our guests have come to love.
+
+                    Our journey has not always been easy, but dedication has always been our strongest ingredient. From
+                    selecting the freshest local ingredients to building a team of talented chefs, everything we do
+                    reflects our commitment to quality. Bella Vista has grown into a place where families celebrate,
+                    friends gather, and memories are created.
+
+                    Today, Bella Vista stands proud as a symbol of passion and hospitality. We continue to evolve,
+                    innovate, and craft experiences that stay in the hearts of our guests long after they leave. Whether
+                    you visit us for a quiet dinner, a celebration, or simply a moment of comfort, Bella Vista welcomes
+                    you with the same warmth and love that inspired our very beginning.</p>
+            </div>
+            <div class="col-lg-5 ps-4 ms-4 section2-img">
+                <img class="img-fluid" src="int1.jpg" alt="" style="height: 500px; width: 100%;">
+            </div>
+
+        </div>
+    </section>
+
+    <!--popover-->
+    <section class="py-5">
+        <div class="container">
+            <div class="row mb-4 mt-5">
+                <div class="col-md-8 mx-auto text-center">
+                    <h2 class="fw-bold">Our Mission & Values</h2>
+                    <p class="pt-2 ">
+                        At Bella Vista, our mission is to bring the true spirit of Italian cuisine to every table.
+                        We combine time-honored recipes with fresh, locally sourced ingredients to create dishes
+                        that are both authentic and innovative. Our values are simple: quality, hospitality, and
+                        passion.
+                        From the welcoming ambiance to the final bite, every detail is crafted to deliver a memorable
+                        dining experience.
+                    </p>
+                </div>
+            </div>
+
+            <div class="row text-center pt-5 gy-4 section3-icon">
+                <div class="col-lg-3 col-md-3 ">
+                    <div class="p-4 sec-border h-100">
+                        <i class="fa-solid fa-truck fs-1 mb-2" role="button" data-bs-toggle="popover"
+                            data-bs-trigger="hover focus" data-bs-placement="top"
+                            data-bs-content="Fast, reliable delivery from our kitchen to your door in under 30 minutes (when available)."></i>
+                        <h5 class="mt-2">Fast Delivery</h5>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-3">
+                    <div class="p-4 sec-border h-100">
+                        <i class="bi bi-emoji-smile-fill fs-1 mb-2" role="button" data-bs-toggle="popover"
+                            data-bs-trigger="hover focus" data-bs-placement="top"
+                            data-bs-content="Handcrafted recipes using premium ingredients-every dish is made with care and flavor."></i>
+                        <h5 class="mt-2">Delicious</h5>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-3 ">
+                    <div class="p-4 sec-border h-100">
+                        <i class="bi bi-heart-pulse-fill fs-1 mb-2" role="button" data-bs-toggle="popover"
+                            data-bs-trigger="hover focus" data-bs-placement="top"
+                            data-bs-content="Fresh vegetables, balanced portions and healthier alternatives without compromising taste."></i>
+                        <h5 class="mt-2">Healthy</h5>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-3">
+                    <div class="p-4 sec-border h-100">
+                        <i class="bi bi-laptop-fill fs-1 mb-2" role="button" data-bs-toggle="popover"
+                            data-bs-trigger="hover focus" data-bs-placement="top"
+                            data-bs-content="Easy online ordering and secure payment for pickup or delivery."></i>
+                        <h5 class="mt-2">Online Ordering</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!--our achivement-->
+    <section class="section4-number border-top">
+        <div class="row stats-section">
+            <div class="stats-intro">
+                <h1>Our Achivevements</h1>
+                <p> At Bella Vesta, we take pride in our journey and achievements. Here's a glimpse of our milestones:
+                </p>
+            </div>
+
+            <div class="row cards-container">
+                <div class="col-lg-3 card">
+                    <div class="number" data-target="50000">0</div>
+                    <div>Happy Customers</div>
+                </div>
+                <div class="col-lg-3  card">
+                    <div class="number" data-target="10">0</div>
+                    <div>Years of Experience</div>
+                </div>
+                <div class="col-lg-3 card">
+                    <div class="number" data-target="120">0</div>
+                    <div>Dishes in Menu</div>
+                </div>
+                <div class="col-lg-3  card">
+                    <div class="number" data-target="5">0</div>
+                    <div>Awards Won</div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!--footer-->
+    <footer class="pt-5 pb-4" style="background:#2f6b4f; color:white;">
+        <div class="container">
+            <div class="row">
+
+                <!-- About -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h3 class="fw-bold">Bella Vista</h3>
+                    <p class="mt-3">
+                        Enjoy a modern, beautiful and fully responsive restaurant website.
+                        Here you can showcase your best dishes, menu, services and everything your brand offers.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="fw-bold">Quick Links</h5>
+                    <ul class="list-unstyled mt-3">
+                        <li><a href="home.html" class="text-white text-decoration-none">Home</a></li>
+                        <li><a href="about.html" class="text-white text-decoration-none">About</a></li>
+                        <li><a href="services.html" class="text-white text-decoration-none">Services</a></li>
+                        <li><a href="portfolio.html" class="text-white text-decoration-none">Portfolio</a></li>
+                        <li><a href="single-portfolio.html" class="text-white text-decoration-none">Single Portfolio</a></li>
+                    </ul>
+                </div>
+
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="fw-bold">More Quick links</h5>
+                    <ul class="list-unstyled mt-3">
+                        <li><a href="pricing.html" class="text-white text-decoration-none">Pricing</a></li>
+                        <li><a href="blog.html" class="text-white text-decoration-none">Blog</a></li>
+                        <li><a href="single-blog.html" class="text-white text-decoration-none">Single Blog</a></li>
+                        <li><a href="team.html" class="text-white text-decoration-none">Team</a></li>
+                        <li><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact + Social -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5 class="fw-bold">Contact Us</h5>
+                    <div class=" mt-3">
+                        <a class="text-white social" href="#"><i class="fa-solid fa-map-pin me-2"></i>Herat,
+                            Afghanistan</a> <br>
+                        <a class="text-white social" href="#"><i
+                                class="fa-solid fa-phone me-2"></i>+93-799-2000-20</a><br>
+                        <a class="text-white social" href="#"><i
+                                class="fa-solid fa-message me-2"></i>info@bellavista.com</a><br>
+                    </div>
+
+                    <div class="d-flex gap-3 mt-3 fs-4">
+                        <a href="#" class="text-white"><i class="fa-brands fa-facebook social-icon"></i></a>
+                        <a href="#" class="text-white"><i class="fa-brands fa-twitter social-icon"></i></a>
+                        <a href="#" class="text-white"><i class="fa-solid fa-message social-icon"></i></a>
+                        <a href="#" class="text-white"><i class="fa-brands fa-whatsapp social-icon"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="row">
+                <div class="text-center mt-4 border-top pt-3" style="opacity:0.8;">
+                    &copy; 2025 Bella Vista _ All Rights Reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Initialize all popovers (enable hover + focus trigger)
+        document.addEventListener('DOMContentLoaded', function () {
+            var popoverTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="popover"]'));
+            var popoverList = popoverTriggerList.map(function (popoverTriggerEl) {
+                return new bootstrap.Popover(popoverTriggerEl, { trigger: 'hover focus' });
+            });
+        });
+    </script>
+
+
+    <script>
+        const counters = document.querySelectorAll('.number');
+        const speed = 200; // سرعت شمارش
+
+        counters.forEach(counter => {
+            const animate = () => {
+                const target = +counter.getAttribute('data-target');
+                const count = +counter.innerText;
+                const increment = target / speed;
+
+                if (count < target) {
+                    counter.innerText = Math.ceil(count + increment);
+                    setTimeout(animate, 20);
+                } else {
+                    counter.innerText = target;
+                }
+            };
+
+            animate();
+        });
+    </script>
+</body>
+
+</html>

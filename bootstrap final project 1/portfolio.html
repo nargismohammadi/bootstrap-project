@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="../Third folder/bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <script src="../Third folder/bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+
+    <link rel="stylesheet"
+        href="../Third folder/fontawesome-free-7.0.1-web (2)/fontawesome-free-7.0.1-web/css/all.min.css">
+
+    <style>
+        .navbar {
+            background-color: #2f6b4f;
+
+        }
+
+        .navbar a {
+            color: white;
+        }
+
+
+
+
+        /* Intro */
+        .portfolio-intro {
+            height: 70vh;
+            background: url(abo2.jpg) center/cover no-repeat;
+            position: relative;
+        }
+
+        .portfolio-intro::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.45);
+        }
+
+        .intro-content {
+            position: relative;
+            z-index: 2;
+            color: white;
+            padding: 20px;
+        }
+
+        .intro-title {
+            font-size: 3.2rem;
+            font-weight: 700;
+        }
+
+        .intro-text {
+            font-size: 1.2rem;
+        }
+
+
+
+
+        /* basic layout */
+        .filter-bar {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin: 30px 0;
+        }
+
+        .filter-btn {
+            background: transparent;
+            border: 1px solid #ddd;
+            padding: 8px 14px;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: all .25s;
+            font-weight: 600;
+        }
+
+        .filter-btn:hover {
+            transform: translateY(-3px);
+        }
+
+        .filter-btn.active {
+            background: #222;
+            color: #fff;
+            border-color: #222;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 18px;
+            align-items: start;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 14px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+            transform: translateY(0);
+            opacity: 1;
+            transition: all .45s cubic-bezier(.22, .9, .3, 1);
+            background: #fff;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            display: block;
+            transition: transform .6s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.06);
+        }
+
+        .gallery-item.hidden {
+            opacity: 0;
+            transform: scale(.98);
+            pointer-events: none;
+            filter: blur(3px);
+            height: 0;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* responsive*/
+        @media (max-width:600px) {
+            .gallery-item img {
+                height: 140px;
+            }
+        }
+
+
+        .category-h1 {
+            font-size: 50px;
+            text-shadow: 10px 10px 10px #2f6b4f;
+            padding: 10px;
+        }
+
+
+
+
+        /* portfolio1-1 */
+        .single-1 {
+            height: 620px;
+            color: black;
+            text-align: center;
+            padding: 20px;
+            margin-left: 20px;
+            border: 1px;
+            border-top: 7px solid #2f6b4f;
+            border-bottom: 7px solid #2f6b4f;
+            border-left: 1px solid #2f6b4f;
+            border-right: 1px solid #2f6b4f;
+            border-radius: 20px;
+            transition: all 2s;
+        }
+
+        .single-1:hover {
+            transform: scale(0.8);
+        }
+
+        .button {
+            background-color: #d96a1e;
+        }
+
+        .linked {
+            text-decoration: none;
+            color: black;
+        }
+
+
+
+
+        .social {
+            text-decoration: none;
+        }
+
+        .social-icon {
+            font-size: 30px;
+            transition: all 0.5s;
+        }
+
+        .social-icon:hover {
+            transform: scale(1.1);
+            font-size: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!--header-->
+    <section>
+        <div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <nav class="navbar navbar-expand-sm">
+
+                        <a class="navbar-brand ps-4" href="#">Bella Vista</a>
+                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collaps">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                        <div class="collapse navbar-collapse" id="collaps">
+                            <ul class="navbar-nav ms-auto">
+                                <li class="nav-item ">
+                                    <a class="nav-link" href="home.html">Home</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="about.html">About</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="services.html">Services</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link" href="portfolio.html">Portfolio</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="single-portfolio.html">Single Portfolio</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="pricing.html">Pricing</a>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a class="nav-link" href="blog.html">Blog</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="single-blog.html">Single Blog</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="team.html">Team</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link pe-4" href="contact.html">Contact</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!--intro section-->
+    <section class="portfolio-intro d-flex align-items-center justify-content-center">
+        <div class=" row intro-content text-center">
+            <h1 class="intro-title text-white">Discover Bella Vesta Moments</h1>
+            <p class="intro-text">
+                "Explore a rich collection of our finest dishes, elegant interior designs, unforgettable events, and the
+                <br>
+                unique moments that define Bella Vesta. From beautifully crafted plates to vibrant celebrations and live
+                <br>
+                performances, our portfolio reflects the true spirit of our restaurant_where exceptional taste, warm
+                <br>
+                ambiance, and memorable experiences come together. Discover the artistry behind every detail and see why
+                <br>
+                Bella Vesta is more than a restaurant-it's a lifestyle.""
+            </p>
+        </div>
+    </section>
+
+
+
+    <!-- Category -->
+    <section class="container" id="portfolio">
+        <h1 class="text-center mt-5 border-top pt-5 category-h1">Category filter</h1>
+        <div class="filter-bar" role="toolbar" aria-label="Portfolio categories">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="Food">Food</button>
+            <button class="filter-btn" data-filter="Drinks">Drinks</button>
+            <button class="filter-btn" data-filter="Desserts">Desserts</button>
+            <button class="filter-btn" data-filter="Interior">Interior</button>
+        </div>
+
+
+        <div class="gallery">
+            <div class="gallery-item" data-category="Food">
+                <img src="abo4.jpg" alt="Delicious dish" style="height: 500px;">
+                <div class="caption">
+                    <p>Beryan kitchen</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="Drinks">
+                <img src="drink.jpg" alt="Signature cocktail" style="height: 500px;">
+                <div class="caption">
+                    <p>Cocktail</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="Desserts">
+                <img src="ser10.jpg" alt="Signature cocktail" style="height: 500px;">
+                <div class="caption">
+                    <p>tramiso dessert</p>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="Interior Events">
+                <img src="int1.jpg" alt="Interior view" style="height: 500px;">
+                <div class="caption">
+                    <p>Private Event Space</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!--single-->
+    <section class="container">
+        <div class="row text-center pb-5 mb-5 mt-5 border-top pt-5 ms-5">
+            <div class="col-lg-4">
+                <div class="card single-1">
+                    <img class="card-img-top img-fluid image" src="sing3.jpg" alt="Card image">
+                    <div class="card-body">
+                        <h4 class="card-title">Mohito</h4>
+                        <p class="card-text">Refrishing mint and lime cockatail with price ice.</p>
+                        <button type="button" class="btn button">See All Dishes</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="card single-1">
+                    <a class="linked" href="single-portfolio.html"><img class="card-img-top img-fluid image"
+                            src="sing4.jpg" alt="Card image">
+                        <div class="card-body">
+                            <h4 class="card-title">Lazania</h4>
+                            <p class="card-text">Layered pasta with rich meat and cheese sause.</p>
+                            <button type="button" class="btn button">See All Dishes</button>
+                        </div>
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="card single-1">
+                    <img class="card-img-top img-fluid image" src="sing1.jpg" alt="Card image">
+                    <div class="card-body">
+                        <h4 class="card-title">Chocolate Dessert</h4>
+                        <p class="card-text">Decadent chocolate treat to sataisfy your sweet tooth.</p>
+                        <button type="button" class="btn button">See All Dishes</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!--footer-->
+    <footer class="pt-5 pb-4" style="background:#2f6b4f; color:white;">
+        <div class="container">
+            <div class="row">
+
+                <!-- About -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h3 class="fw-bold">Bella Vista</h3>
+                    <p class="mt-3">
+                        Enjoy a modern, beautiful and fully responsive restaurant website.
+                        Here you can showcase your best dishes, menu, services and everything your brand offers.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="fw-bold">Quick Links</h5>
+                    <ul class="list-unstyled mt-3">
+                        <li><a href="home.html" class="text-white text-decoration-none">Home</a></li>
+                        <li><a href="about.html" class="text-white text-decoration-none">About</a></li>
+                        <li><a href="services.html" class="text-white text-decoration-none">Services</a></li>
+                        <li><a href="portfolio.html" class="text-white text-decoration-none">Portfolio</a></li>
+                        <li><a href="single-portfolio.html" class="text-white text-decoration-none text-dark">Single
+                                Portfolio</a></li>
+                    </ul>
+                </div>
+
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="fw-bold">More Quick links</h5>
+                    <ul class="list-unstyled mt-3">
+                        <li><a href="pricing.html" class="text-white text-decoration-none">Pricing</a></li>
+                        <li><a href="blog.html" class="text-white text-decoration-none">Blog</a></li>
+                        <li><a href="single-blog.html" class="text-white text-decoration-none">Single Blog</a></li>
+                        <li><a href="team.html" class="text-white text-decoration-none">Team</a></li>
+                        <li><a href="contact.html" class="text-white text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact + Social -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <h5 class="fw-bold">Contact Us</h5>
+                    <div class=" mt-3">
+                        <a class="text-white social" href="#"><i class="fa-solid fa-map-pin me-2"></i>Herat,
+                            Afghanistan</a> <br>
+                        <a class="text-white social" href="#"><i
+                                class="fa-solid fa-phone me-2"></i>+93-799-2000-20</a><br>
+                        <a class="text-white social" href="#"><i
+                                class="fa-solid fa-message me-2"></i>info@bellavista.com</a><br>
+                    </div>
+
+                    <div class="d-flex gap-3 mt-3 fs-4">
+                        <a href="#" class="text-white"><i class="fa-brands fa-facebook social-icon"></i></a>
+                        <a href="#" class="text-white"><i class="fa-brands fa-twitter social-icon"></i></a>
+                        <a href="#" class="text-white"><i class="fa-solid fa-message social-icon"></i></a>
+                        <a href="#" class="text-white"><i class="fa-brands fa-whatsapp social-icon"></i></a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="row">
+                <div class="text-center mt-4 border-top pt-3" style="opacity:0.8;">
+                    &copy; 2025 Bella Vista _ All Rights Reserved.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+        (function () {
+            const buttons = document.querySelectorAll('.filter-btn');
+            const items = document.querySelectorAll('.gallery-item');
+
+            function filterItems(filter) {
+                items.forEach(it => {
+                    const cats = (it.getAttribute('data-category') || '').split(/\s+/);
+                    // if 'all' -> show all
+                    if (filter === 'all' || cats.includes(filter)) {
+                        it.classList.remove('hidden');
+                    } else {
+                        it.classList.add('hidden');
+                    }
+                });
+            }
+
+            // initial: show all
+            filterItems('all');
+
+            buttons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    // active class
+                    buttons.forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+
+                    const filter = btn.getAttribute('data-filter');
+                    filterItems(filter);
+                });
+            });
+
+            // optional: keyboard accessibility (arrow keys to move focus)
+            let focusIndex = 0;
+            const btnArray = Array.from(buttons);
+            btnArray.forEach((b, i) => b.addEventListener('keydown', e => {
+                if (e.key === 'ArrowRight') { focusIndex = (i + 1) % btnArray.length; btnArray[focusIndex].focus(); }
+                if (e.key === 'ArrowLeft') { focusIndex = (i - 1 + btnArray.length) % btnArray.length; btnArray[focusIndex].focus(); }
+            }));
+        })();
+    </script>
+
+</body>
+
+</html>
